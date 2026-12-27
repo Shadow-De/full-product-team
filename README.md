@@ -60,3 +60,7 @@ It checks that evidence is written down. It cannot tell whether the evidence is 
 - Standards were checked on 27 December 2026. Laws and store rules change, so confirm anything close to a deadline.
 - It is not legal or financial advice, and does not replace customer interviews or an independent security test.
 - Early version, not yet run on a full project.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
